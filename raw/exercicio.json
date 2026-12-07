@@ -177,7 +177,6 @@
 [160575,"Erika Kokay","PT","DF"],
 [160640,"Eros Biondini","PL","MG"],
 [204482,"Euclydes Pettersen","REPUBLICANOS","MG"],
-[74454,"Eunício Oliveira","MDB","CE"],
 [178871,"Evair Vieira de Melo","REPUBLICANOS","ES"],
 [178905,"Fabio Garcia","UNIÃO","MT"],
 [220681,"Fábio Macedo","PODE","MA"],
@@ -344,7 +343,7 @@
 [220655,"Mario Frias","PL","SP"],
 [74158,"Mário Heringer","PDT","MG"],
 [178858,"Mário Negromonte Jr.","PSB","BA"],
-[204566,"Marreca Filho","PRD","MA"],
+[204566,"Marreca Filho","PODE","MA"],
 [220572,"Marussa Boldrin","REPUBLICANOS","GO"],
 [178843,"Marx Beltrão","UNIÃO","AL"],
 [220661,"Matheus Noronha","PL","CE"],
@@ -368,6 +367,7 @@
 [220617,"Murillo Gouvea","PSDB","RJ"],
 [220584,"Murilo Galdino","REPUBLICANOS","PB"],
 [204453,"Natália Bonavides","PT","RN"],
+[233218,"Nelinho Freitas","MDB","CE"],
 [204449,"Nelson Barbudo","PODE","MT"],
 [220622,"Nely Aquino","PODE","MG"],
 [220703,"Neto Carletto","AVANTE","BA"],
@@ -597,5 +597,5 @@
 [5783,"Zenaide Maia","PSD","RN"],
 [3806,"Zequinha Marinho","PODE","PA"]
 ],
-"ref":"2026-11-13"
+"ref":"2026-12-07"
 }
